@@ -32,5 +32,5 @@ Validated on a multi-class email dataset containing `text` and `label` columns (
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/emailPhishSpamAnalyzer.git](https://github.com/xiratyMustackym/emailPhishSpamAnalyzer.git)
+   git clone https://github.com/xiratyMustackym/emailPhishSpamAnalyzer.git
    cd emailPhishSpamAnalyzer
